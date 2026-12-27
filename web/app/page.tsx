@@ -7,6 +7,7 @@ const highlights = [
   { number: "04", title: "Spending & budgets", copy: "Notice spending by category and set weekly or monthly boundaries." },
   { number: "05", title: "Local-first sync", copy: "Keep your data close; connect an optional Supabase project when you want sync." },
   { number: "06", title: "iPhone shortcuts", copy: "Log expenses with Shortcuts and Back Tap on supported iPhones." },
+  { number: "07", title: "Make it your own", copy: "Shape routines, schedules, focus length, category limits, theme, and your personal brief around your real life." },
 ];
 
 export default function LandingPage() {
@@ -28,7 +29,7 @@ export default function LandingPage() {
           <p className="hero-lede">Offline-first habits, goals, and expenses across iPhone, Mac, and Web — 100% open source.</p>
           <div className="hero-actions">
             <Link href="/app" className="button button-dark">Open Web App <span className="button-arrow">↗</span></Link>
-            <a className="hero-note" href="https://github.com/param20h/ResoDeck" target="_blank" rel="noreferrer">Source &amp; star on GitHub ↗</a>
+            <a className="hero-note" href="https://github.com/param20h/ResoDeck" target="_blank" rel="noreferrer">Star ResoDeck on GitHub ↗</a>
           </div>
           <div className="hero-footnote"><span className="footline" /> A slower, more human dashboard</div>
         </div>
@@ -95,7 +96,8 @@ export default function LandingPage() {
         <span className="eyebrow"><span className="eyebrow-dot" /> Your next chapter, at your pace</span>
         <h2>Begin where<br /><em>you are.</em></h2>
         <Link href="/app" className="button button-light">Step inside <span className="button-arrow">↗</span></Link>
-        <p>Made for real days, not perfect ones.</p>
+        <p>Try the web app, make it yours, and star the open-source project on GitHub.</p>
+        <a className="closing-star-link" href="https://github.com/param20h/ResoDeck" target="_blank" rel="noreferrer">Star ResoDeck on GitHub ↗</a>
       </section>
 
       <footer className="site-footer"><Link href="/" className="brand"><span className="brand-mark">r.</span> resodeck</Link><span>A gentle place to keep going.</span><span>© {new Date().getFullYear()} ResoDeck</span></footer>
