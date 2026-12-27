@@ -96,10 +96,12 @@ function AuthDialog({
     if (!supabase) return;
     setBusy(true);
     setMessage("");
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+    const emailRedirectTo = `${window.location.origin}${basePath}/app/`;
     const result = mode === "otp"
-      ? await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/app` } })
+      ? await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo } })
       : creating
-        ? await supabase.auth.signUp({ email, password, options: { emailRedirectTo: `${window.location.origin}/app` } })
+        ? await supabase.auth.signUp({ email, password, options: { emailRedirectTo } })
         : await supabase.auth.signInWithPassword({ email, password });
     setBusy(false);
     if (result.error) {

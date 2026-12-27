@@ -71,6 +71,12 @@ npm run build
 npm run start
 ```
 
+### Deploy the web app to GitHub Pages
+
+The repository includes a static-export config and a Pages workflow. In GitHub, open **Settings → Pages**, choose **GitHub Actions** as the source, then push a change under `web/` to `main` or run **Actions → Deploy Web to GitHub Pages → Run workflow**. The workflow builds `web/out` and deploys it. After it succeeds, the site is available at `https://param20h.github.io/ResoDeck/` and the dashboard at `/ResoDeck/app/`.
+
+The Pages build intentionally receives no Supabase URL or key, so the public deployment uses local browser storage only. This keeps those values out of GitHub and the deployed bundle. If you later enable Supabase sync, remember that browser apps expose their URL and publishable key to visitors even when supplied as Actions secrets; never use a `service_role` key. For authenticated deployment, also add the deployed `/ResoDeck/app/` URL to Supabase's allowed redirect URLs.
+
 ## Run the iOS and macOS apps
 
 Requirements: macOS, Xcode, and [XcodeGen](https://github.com/yonaskolb/XcodeGen). A free Personal Team is sufficient for local device development; the project does not require paid Apple Developer membership, CloudKit, iCloud, or App Groups.
