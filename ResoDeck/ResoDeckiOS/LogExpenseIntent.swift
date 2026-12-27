@@ -50,6 +50,7 @@ struct LogExpenseIntent: AppIntent {
             )
             context.insert(expense)
             try context.save()
+            ResoDeckLocalChange.post()
             WidgetCenter.shared.reloadAllTimelines()
         }
 

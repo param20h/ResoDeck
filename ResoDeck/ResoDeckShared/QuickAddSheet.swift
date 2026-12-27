@@ -8,6 +8,7 @@ struct QuickAddSheet: View {
     @State private var inputText = ""
     @State private var hasReminder = false
     @State private var reminderAt = Date.now.addingTimeInterval(60 * 60)
+    @State private var recurrenceRule = RecurrenceSchedule.daily
     @State private var pendingItem: TrackableItemEntity?
     @State private var alertMessage: String?
 
@@ -28,6 +29,12 @@ struct QuickAddSheet: View {
                     TextField("e.g. Read 20 pages or Ship app by Jan 5", text: $inputText, axis: .vertical)
                         .lineLimit(1...3)
                         .submitLabel(.done)
+                        .onChange(of: inputText) { _, value in
+                            if let parsedReminder = NaturalLanguageParser.parse(value).reminderAt {
+                                reminderAt = parsedReminder
+                                hasReminder = true
+                            }
+                        }
                     if !parsedEntry.title.isEmpty {
                         Label(
                             "\(parsedEntry.category.displayName)\(parsedEntry.targetNote.isEmpty ? "" : " • \(parsedEntry.targetNote)")",
@@ -45,6 +52,7 @@ struct QuickAddSheet: View {
                     }
                 }
 
+                recurrenceSection
                 reminderSection
             }
             .scrollContentBackground(.hidden)
@@ -70,6 +78,12 @@ struct QuickAddSheet: View {
             Button("OK", role: .cancel) { alertMessage = nil }
         } message: {
             Text(alertMessage ?? "The item could not be saved.")
+        }
+    }
+
+    private var recurrenceSection: some View {
+        Section("Schedule") {
+            RecurrencePicker(selection: $recurrenceRule)
         }
     }
 
@@ -117,6 +131,7 @@ struct QuickAddSheet: View {
                     category: parsedEntry.category,
                     targetNote: parsedEntry.targetNote,
                     reminderAt: hasReminder ? reminderAt : nil,
+                    recurrenceRule: recurrenceRule,
                     in: modelContext
                 )
                 dismiss()

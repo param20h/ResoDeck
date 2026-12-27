@@ -9,7 +9,9 @@
 /* Begin PBXBuildFile section */
 		002EC92D53F6A63E232BA573 /* ResoDeckTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918EB4F1DD85E9654192C015 /* ResoDeckTypes.swift */; };
 		025B5CE47B3FDE0D693CF8F4 /* ResoDeckHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1352A0EC37987B47A067AB55 /* ResoDeckHomeView.swift */; };
+		06272CA1D9C43224B591549D /* SupabaseAuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BCABA43CBFEC2F1FED407C2 /* SupabaseAuthManager.swift */; };
 		063A1BB6B4914009EBD83EB5 /* SpendingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9868D7D6D723A607F1BBB5 /* SpendingView.swift */; };
+		0976D9A1BEBB3F8AA82895A5 /* SupabaseSyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D852256A09C1CD057586714 /* SupabaseSyncEngine.swift */; };
 		0BCF1383024FCDCE692B3306 /* ResoDeckiOSWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A33BF39FE2258923A6D83029 /* ResoDeckiOSWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		13E2AAC0A580B05BF992E682 /* ExpenseParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07EA63FA5D7698B392B2CA8C /* ExpenseParser.swift */; };
 		15E4423BB37ED788E56064D5 /* ResoDeckPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 871E9DA5EE1679ACF334F0A5 /* ResoDeckPalette.swift */; };
@@ -29,19 +31,24 @@
 		37D30496AC224FDA67586223 /* SpendingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9868D7D6D723A607F1BBB5 /* SpendingView.swift */; };
 		3C8071F23B95A325DBDF36E7 /* ResoDeckiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F82761750883BDDABCDBC5AA /* ResoDeckiOSApp.swift */; };
 		3E453EBD5682658A72A188FA /* QuickAddSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CCD67A1F96AAFEEF6B18A16 /* QuickAddSheet.swift */; };
+		3EF571D6A3ED3A01FAE98EAB /* DataTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70389CD09011B13F23F50884 /* DataTransfer.swift */; };
 		413CE8C5EB9CDFFBFC28CBC0 /* ItemOperations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1016B0109093546817FD59 /* ItemOperations.swift */; };
 		415EB7230BFC663392DA5860 /* ResoDeckPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 871E9DA5EE1679ACF334F0A5 /* ResoDeckPalette.swift */; };
 		423D155DC9B13C3DB4E35F9F /* ResoDeckPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9160CA935BEBCD68343EC41 /* ResoDeckPersistence.swift */; };
+		429ADB5456DD9A134290844A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95EF653FF570FD805F380DCF /* SettingsView.swift */; };
 		44CC294983FD3A8B37879F84 /* ExpenseEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68F8E03899E397F13EFC8699 /* ExpenseEntity.swift */; };
 		453C2DEEF1EBF2BF328AFA17 /* ItemEditSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E2BCDE0EA4B5CF03947B4C /* ItemEditSheet.swift */; };
 		478EDE44992997E2BE9CA9F0 /* ResoDeckPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9160CA935BEBCD68343EC41 /* ResoDeckPersistence.swift */; };
-		4C9BB2C6E7E203CD7567747B /* ResoDeckRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9408C2BA319ADE8F7FD9E3B8 /* ResoDeckRootView.swift */; };
+		4F31D362DD9E694BA7819A3D /* CommandPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85D39CC537E40F7E75CF0C5B /* CommandPaletteView.swift */; };
 		5445E1F82CD33A896634B544 /* ChallengeSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 896E2E55BEDA6B4BBECAB331 /* ChallengeSettingsSheet.swift */; };
 		5E59842409319C7964E39FD7 /* NaturalLanguageParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40123336024235632FF42BC4 /* NaturalLanguageParser.swift */; };
 		613EEC9908648E54FB0B3340 /* ExpenseEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68F8E03899E397F13EFC8699 /* ExpenseEntity.swift */; };
+		688616FD9760067A231391F7 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95EF653FF570FD805F380DCF /* SettingsView.swift */; };
+		6B18D94C1F12373A608EB33C /* DataTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70389CD09011B13F23F50884 /* DataTransfer.swift */; };
+		6EB5F1A6645123DAC4AA9FCE /* SupabaseAccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A12C3227E680234D53D9B5 /* SupabaseAccountView.swift */; };
 		70C02AFCA63E7BB5A565BA4B /* ItemOperations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1016B0109093546817FD59 /* ItemOperations.swift */; };
+		72523B61A8051F2D71A5A8C4 /* ResoDeckLocalChange.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3060002FC457E9638724C0DF /* ResoDeckLocalChange.swift */; };
 		73A0062826FD6D3F2C0E076B /* ResoDeckPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 871E9DA5EE1679ACF334F0A5 /* ResoDeckPalette.swift */; };
-		73B6442CD3463FBDB376C6B8 /* ResoDeckRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9408C2BA319ADE8F7FD9E3B8 /* ResoDeckRootView.swift */; };
 		7801D5E61E0BDDBAD6DC4025 /* ResoDeckPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9160CA935BEBCD68343EC41 /* ResoDeckPersistence.swift */; };
 		7B29F4791C2904B1F5C5553A /* ResoDeckModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41CAA93E2DCEF1EBF5828B45 /* ResoDeckModels.swift */; };
 		8986CDE186FC080AFCF75FF0 /* ResoDeckText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53500584E09B4E7FF7663083 /* ResoDeckText.swift */; };
@@ -50,10 +57,18 @@
 		90D432380424B5698497E508 /* ResoDeckTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918EB4F1DD85E9654192C015 /* ResoDeckTypes.swift */; };
 		921A8BAE5F3A59170AA2EEF9 /* ResoDeckRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9408C2BA319ADE8F7FD9E3B8 /* ResoDeckRootView.swift */; };
 		92511775B183F74904780F2C /* NaturalLanguageParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40123336024235632FF42BC4 /* NaturalLanguageParser.swift */; };
+		92C7DB19485D2F10D703EDA8 /* CommandPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85D39CC537E40F7E75CF0C5B /* CommandPaletteView.swift */; };
 		92CBC69B4C49258F4236BBA6 /* QuickAddSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CCD67A1F96AAFEEF6B18A16 /* QuickAddSheet.swift */; };
 		A2D5C822AAB6BB8B792BBA99 /* ChallengeSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 896E2E55BEDA6B4BBECAB331 /* ChallengeSettingsSheet.swift */; };
+		A44BF6175112E4080D74C62C /* DataTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70389CD09011B13F23F50884 /* DataTransfer.swift */; };
 		A496D3D4F87A688CB1ACD0EC /* ToggleItemIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 063E69889C9ED81C18E1660D /* ToggleItemIntent.swift */; };
+		A4E75E65A6669C7E5525C2FF /* SupabaseAuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BCABA43CBFEC2F1FED407C2 /* SupabaseAuthManager.swift */; };
+		A73A8C89C0A6686239A312B3 /* ResoDeckTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F23089474BD94AA86A11BBB /* ResoDeckTests.swift */; };
+		AA448A86F2AFA39F8A49873D /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 38950A2064C227F25D605F4B /* Supabase */; };
+		AEAE1C615CD44B2CE090F839 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95EF653FF570FD805F380DCF /* SettingsView.swift */; };
 		B0DA52A94484498881701DA2 /* ItemOperations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1016B0109093546817FD59 /* ItemOperations.swift */; };
+		B0DD38B5DF2B380DF7D6C019 /* ResoDeckLocalChange.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3060002FC457E9638724C0DF /* ResoDeckLocalChange.swift */; };
+		B1D0748592C6564F76AE977F /* CommandPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85D39CC537E40F7E75CF0C5B /* CommandPaletteView.swift */; };
 		B43253409259928ED73CEF83 /* SpendingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9868D7D6D723A607F1BBB5 /* SpendingView.swift */; };
 		B64F456225272467D7B68D31 /* ItemEditSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E2BCDE0EA4B5CF03947B4C /* ItemEditSheet.swift */; };
 		B71A939373308CEEAE0E78BC /* LogExpenseIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB2F954D0126FD0AF532B821 /* LogExpenseIntent.swift */; };
@@ -62,27 +77,42 @@
 		BE4C73FFF8E127349B1F7411 /* SpendingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B9868D7D6D723A607F1BBB5 /* SpendingView.swift */; };
 		C1C910E8E89F78FF96AF2993 /* ResoDeckRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9408C2BA319ADE8F7FD9E3B8 /* ResoDeckRootView.swift */; };
 		C947997770417AF6B2242D03 /* ExpenseParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07EA63FA5D7698B392B2CA8C /* ExpenseParser.swift */; };
+		CCDFFE70D9B0FC2670DB4A1C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95EF653FF570FD805F380DCF /* SettingsView.swift */; };
 		CDD0D9544B8A7D147E6210A2 /* ExpenseEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68F8E03899E397F13EFC8699 /* ExpenseEntity.swift */; };
 		CDFC886842A385C79BE42308 /* ResoDeckWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DEFFE2B49E39458A37CF449 /* ResoDeckWidget.swift */; };
 		CE2B5F375304A3096BD6A0E4 /* ResoDeckWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DEFFE2B49E39458A37CF449 /* ResoDeckWidget.swift */; };
 		CFA806EA11AED6E29F9542F4 /* ReminderManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0094C15FA0D2F8B4E9164D8F /* ReminderManager.swift */; };
+		D38FE97C1BAD3B1D16A79D4A /* SupabaseSyncEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D852256A09C1CD057586714 /* SupabaseSyncEngine.swift */; };
 		D5FFDBC6C8D156B762615054 /* NaturalLanguageParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40123336024235632FF42BC4 /* NaturalLanguageParser.swift */; };
 		D7EF815FDDDA337CCCB6E4E4 /* ResoDeckText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53500584E09B4E7FF7663083 /* ResoDeckText.swift */; };
 		DA80706AED2C288CBB5CA090 /* ResoDeckModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41CAA93E2DCEF1EBF5828B45 /* ResoDeckModels.swift */; };
 		DB846E7F4A079233A5E16DFE /* ItemOperations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D1016B0109093546817FD59 /* ItemOperations.swift */; };
+		DBF895E9B2898428ACE0CE48 /* DataTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70389CD09011B13F23F50884 /* DataTransfer.swift */; };
+		DC163BC2269E1697C2D6EA6F /* SupabaseAccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A12C3227E680234D53D9B5 /* SupabaseAccountView.swift */; };
 		DCCB659329282407C6C93215 /* ToggleItemIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 063E69889C9ED81C18E1660D /* ToggleItemIntent.swift */; };
 		DE09CE7BB31EA80FC5A94469 /* ReminderManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0094C15FA0D2F8B4E9164D8F /* ReminderManager.swift */; };
 		E4D590DA8DB83C0C6BEEBCDE /* ResoDeckText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53500584E09B4E7FF7663083 /* ResoDeckText.swift */; };
 		E62400CABEEB8D93AFB7EB69 /* ResoDeckTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 918EB4F1DD85E9654192C015 /* ResoDeckTypes.swift */; };
 		E938E91DE9DE588D51165C1B /* ResoDeckText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53500584E09B4E7FF7663083 /* ResoDeckText.swift */; };
+		EC2DCBE68B2B29CEA2672958 /* ResoDeckLocalChange.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3060002FC457E9638724C0DF /* ResoDeckLocalChange.swift */; };
 		ED009D2D1012311EC76B779E /* ResoDeckPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9160CA935BEBCD68343EC41 /* ResoDeckPersistence.swift */; };
 		EFA439B0EE83D2E25D8A8078 /* ResoDeckMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08ABF60AAEA8812EC4734712 /* ResoDeckMacApp.swift */; };
+		F520DB0F56C057D7721B5EF2 /* ResoDeckLocalChange.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3060002FC457E9638724C0DF /* ResoDeckLocalChange.swift */; };
+		F7DF0DE68734E34EADC94D50 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = BF26145249D2B3B8FE5C6934 /* Supabase */; };
 		F859E2472CC2994C0D3BD020 /* ResoDeckHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1352A0EC37987B47A067AB55 /* ResoDeckHomeView.swift */; };
 		FB9D38B63FD120B8F6107080 /* ItemEditSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E2BCDE0EA4B5CF03947B4C /* ItemEditSheet.swift */; };
 		FC1FA2670F34A0B0AEB81C64 /* ResoDeckHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1352A0EC37987B47A067AB55 /* ResoDeckHomeView.swift */; };
+		FDA674FDCCFE132E20DB8216 /* CommandPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85D39CC537E40F7E75CF0C5B /* CommandPaletteView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		270CBB185D2CDC0209BE7A32 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00446ADDB5D1DCDAB6EA5DC6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 34AEBEDCBD659AC8783EFAC1;
+			remoteInfo = ResoDeckiOS;
+		};
 		4C34C373DE0BC62F7A199E66 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 00446ADDB5D1DCDAB6EA5DC6 /* Project object */;
@@ -129,30 +159,67 @@
 		063E69889C9ED81C18E1660D /* ToggleItemIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleItemIntent.swift; sourceTree = "<group>"; };
 		07EA63FA5D7698B392B2CA8C /* ExpenseParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseParser.swift; sourceTree = "<group>"; };
 		08ABF60AAEA8812EC4734712 /* ResoDeckMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckMacApp.swift; sourceTree = "<group>"; };
+		0D852256A09C1CD057586714 /* SupabaseSyncEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseSyncEngine.swift; sourceTree = "<group>"; };
 		1352A0EC37987B47A067AB55 /* ResoDeckHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckHomeView.swift; sourceTree = "<group>"; };
 		1D1016B0109093546817FD59 /* ItemOperations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemOperations.swift; sourceTree = "<group>"; };
 		20664DE03085D2CD17240E47 /* ResoDeckiOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ResoDeckiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BCABA43CBFEC2F1FED407C2 /* SupabaseAuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseAuthManager.swift; sourceTree = "<group>"; };
+		3060002FC457E9638724C0DF /* ResoDeckLocalChange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckLocalChange.swift; sourceTree = "<group>"; };
 		40123336024235632FF42BC4 /* NaturalLanguageParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NaturalLanguageParser.swift; sourceTree = "<group>"; };
 		41CAA93E2DCEF1EBF5828B45 /* ResoDeckModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckModels.swift; sourceTree = "<group>"; };
 		53500584E09B4E7FF7663083 /* ResoDeckText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckText.swift; sourceTree = "<group>"; };
 		68F8E03899E397F13EFC8699 /* ExpenseEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseEntity.swift; sourceTree = "<group>"; };
+		70389CD09011B13F23F50884 /* DataTransfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataTransfer.swift; sourceTree = "<group>"; };
 		72D0ABF8676EC8702DA450F9 /* ResoDeckMacWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ResoDeckMacWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		7B9868D7D6D723A607F1BBB5 /* SpendingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpendingView.swift; sourceTree = "<group>"; };
+		7F23089474BD94AA86A11BBB /* ResoDeckTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckTests.swift; sourceTree = "<group>"; };
+		85D39CC537E40F7E75CF0C5B /* CommandPaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandPaletteView.swift; sourceTree = "<group>"; };
 		871E9DA5EE1679ACF334F0A5 /* ResoDeckPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckPalette.swift; sourceTree = "<group>"; };
 		896E2E55BEDA6B4BBECAB331 /* ChallengeSettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeSettingsSheet.swift; sourceTree = "<group>"; };
 		8CCD67A1F96AAFEEF6B18A16 /* QuickAddSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAddSheet.swift; sourceTree = "<group>"; };
 		8DEFFE2B49E39458A37CF449 /* ResoDeckWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckWidget.swift; sourceTree = "<group>"; };
 		918EB4F1DD85E9654192C015 /* ResoDeckTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckTypes.swift; sourceTree = "<group>"; };
 		9408C2BA319ADE8F7FD9E3B8 /* ResoDeckRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckRootView.swift; sourceTree = "<group>"; };
+		95EF653FF570FD805F380DCF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		A2A00AF8F6E7C498C7819EC4 /* ResoDeckMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ResoDeckMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A33BF39FE2258923A6D83029 /* ResoDeckiOSWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = ResoDeckiOSWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8A12C3227E680234D53D9B5 /* SupabaseAccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseAccountView.swift; sourceTree = "<group>"; };
 		BB2F954D0126FD0AF532B821 /* LogExpenseIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogExpenseIntent.swift; sourceTree = "<group>"; };
 		D0E2BCDE0EA4B5CF03947B4C /* ItemEditSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemEditSheet.swift; sourceTree = "<group>"; };
+		D86B1507E741DA34AEABAE27 /* ResoDeckTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ResoDeckTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F82761750883BDDABCDBC5AA /* ResoDeckiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckiOSApp.swift; sourceTree = "<group>"; };
 		F9160CA935BEBCD68343EC41 /* ResoDeckPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResoDeckPersistence.swift; sourceTree = "<group>"; };
+		FFA16B277F48C12442DC2DB9 /* Supabase.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Supabase.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFrameworksBuildPhase section */
+		04AB05C87EFA9203E22C89F1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7DF0DE68734E34EADC94D50 /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6CDECE93E63CCA9025A2DAE5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA448A86F2AFA39F8A49873D /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
 /* Begin PBXGroup section */
+		0741885EE99894B5779C881C /* ResoDeckConfig */ = {
+			isa = PBXGroup;
+			children = (
+				FFA16B277F48C12442DC2DB9 /* Supabase.xcconfig */,
+			);
+			path = ResoDeckConfig;
+			sourceTree = "<group>";
+		};
 		3E8C66E3C8EF643ACC0925DD /* ResoDeckWidget */ = {
 			isa = PBXGroup;
 			children = (
@@ -162,10 +229,22 @@
 			path = ResoDeckWidget;
 			sourceTree = "<group>";
 		};
+		6F2B3A963359C188DF4CA002 /* ResoDeckSupabase */ = {
+			isa = PBXGroup;
+			children = (
+				A8A12C3227E680234D53D9B5 /* SupabaseAccountView.swift */,
+				2BCABA43CBFEC2F1FED407C2 /* SupabaseAuthManager.swift */,
+				0D852256A09C1CD057586714 /* SupabaseSyncEngine.swift */,
+			);
+			path = ResoDeckSupabase;
+			sourceTree = "<group>";
+		};
 		ABD50ECE91BF5EDDA423F438 /* ResoDeckShared */ = {
 			isa = PBXGroup;
 			children = (
 				896E2E55BEDA6B4BBECAB331 /* ChallengeSettingsSheet.swift */,
+				85D39CC537E40F7E75CF0C5B /* CommandPaletteView.swift */,
+				70389CD09011B13F23F50884 /* DataTransfer.swift */,
 				68F8E03899E397F13EFC8699 /* ExpenseEntity.swift */,
 				07EA63FA5D7698B392B2CA8C /* ExpenseParser.swift */,
 				D0E2BCDE0EA4B5CF03947B4C /* ItemEditSheet.swift */,
@@ -174,12 +253,14 @@
 				8CCD67A1F96AAFEEF6B18A16 /* QuickAddSheet.swift */,
 				0094C15FA0D2F8B4E9164D8F /* ReminderManager.swift */,
 				1352A0EC37987B47A067AB55 /* ResoDeckHomeView.swift */,
+				3060002FC457E9638724C0DF /* ResoDeckLocalChange.swift */,
 				41CAA93E2DCEF1EBF5828B45 /* ResoDeckModels.swift */,
 				871E9DA5EE1679ACF334F0A5 /* ResoDeckPalette.swift */,
 				F9160CA935BEBCD68343EC41 /* ResoDeckPersistence.swift */,
 				9408C2BA319ADE8F7FD9E3B8 /* ResoDeckRootView.swift */,
 				53500584E09B4E7FF7663083 /* ResoDeckText.swift */,
 				918EB4F1DD85E9654192C015 /* ResoDeckTypes.swift */,
+				95EF653FF570FD805F380DCF /* SettingsView.swift */,
 				7B9868D7D6D723A607F1BBB5 /* SpendingView.swift */,
 			);
 			path = ResoDeckShared;
@@ -202,6 +283,14 @@
 			path = ResoDeckMac;
 			sourceTree = "<group>";
 		};
+		E86DD6BEACC7D500806A5FD3 /* ResoDeckTests */ = {
+			isa = PBXGroup;
+			children = (
+				7F23089474BD94AA86A11BBB /* ResoDeckTests.swift */,
+			);
+			path = ResoDeckTests;
+			sourceTree = "<group>";
+		};
 		EA9F6BF3DE5A63B72A727802 /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -209,6 +298,7 @@
 				A33BF39FE2258923A6D83029 /* ResoDeckiOSWidget.appex */,
 				A2A00AF8F6E7C498C7819EC4 /* ResoDeckMac.app */,
 				72D0ABF8676EC8702DA450F9 /* ResoDeckMacWidget.appex */,
+				D86B1507E741DA34AEABAE27 /* ResoDeckTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -216,9 +306,12 @@
 		F3E7A1FFE6D5AE7E37B7237F = {
 			isa = PBXGroup;
 			children = (
+				0741885EE99894B5779C881C /* ResoDeckConfig */,
 				C4DCF6ECA22B0911123A53DC /* ResoDeckiOS */,
 				D062B58B69D0D79C0D09C2B7 /* ResoDeckMac */,
 				ABD50ECE91BF5EDDA423F438 /* ResoDeckShared */,
+				6F2B3A963359C188DF4CA002 /* ResoDeckSupabase */,
+				E86DD6BEACC7D500806A5FD3 /* ResoDeckTests */,
 				3E8C66E3C8EF643ACC0925DD /* ResoDeckWidget */,
 				EA9F6BF3DE5A63B72A727802 /* Products */,
 			);
@@ -249,6 +342,7 @@
 			buildConfigurationList = C641D24544362E1D1E8678D6 /* Build configuration list for PBXNativeTarget "ResoDeckiOS" */;
 			buildPhases = (
 				68B22FC7A72890A8573F6965 /* Sources */,
+				6CDECE93E63CCA9025A2DAE5 /* Frameworks */,
 				5DEA47E466FF52C907F85D57 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
@@ -258,6 +352,7 @@
 			);
 			name = ResoDeckiOS;
 			packageProductDependencies = (
+				38950A2064C227F25D605F4B /* Supabase */,
 			);
 			productName = ResoDeckiOS;
 			productReference = 20664DE03085D2CD17240E47 /* ResoDeckiOS.app */;
@@ -285,6 +380,7 @@
 			buildConfigurationList = 8EE28D493CFB195A9DE2668C /* Build configuration list for PBXNativeTarget "ResoDeckMac" */;
 			buildPhases = (
 				92712426FDD742041E0F89AB /* Sources */,
+				04AB05C87EFA9203E22C89F1 /* Frameworks */,
 				75B060152148CE258DDA85F2 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
@@ -294,10 +390,29 @@
 			);
 			name = ResoDeckMac;
 			packageProductDependencies = (
+				BF26145249D2B3B8FE5C6934 /* Supabase */,
 			);
 			productName = ResoDeckMac;
 			productReference = A2A00AF8F6E7C498C7819EC4 /* ResoDeckMac.app */;
 			productType = "com.apple.product-type.application";
+		};
+		9A3B3D0E16A13DE0707515BB /* ResoDeckTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A8A5010C285A01A65776956C /* Build configuration list for PBXNativeTarget "ResoDeckTests" */;
+			buildPhases = (
+				B7A53F050E651ACCF79FECFB /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B171C3566AA7F2DE596218DA /* PBXTargetDependency */,
+			);
+			name = ResoDeckTests;
+			packageProductDependencies = (
+			);
+			productName = ResoDeckTests;
+			productReference = D86B1507E741DA34AEABAE27 /* ResoDeckTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -309,15 +424,23 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					0C5054501F2886CD426EDA6E = {
+						DevelopmentTeam = 596CHM9HM7;
 						ProvisioningStyle = Automatic;
 					};
 					34AEBEDCBD659AC8783EFAC1 = {
+						DevelopmentTeam = 596CHM9HM7;
 						ProvisioningStyle = Automatic;
 					};
 					4AA35E5AE7601A901E1609C0 = {
+						DevelopmentTeam = 596CHM9HM7;
 						ProvisioningStyle = Automatic;
 					};
 					68F9E211D382654135417D13 = {
+						DevelopmentTeam = 596CHM9HM7;
+						ProvisioningStyle = Automatic;
+					};
+					9A3B3D0E16A13DE0707515BB = {
+						DevelopmentTeam = 596CHM9HM7;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -331,6 +454,9 @@
 			);
 			mainGroup = F3E7A1FFE6D5AE7E37B7237F;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D23B74A35201F26AF2F41F35 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = EA9F6BF3DE5A63B72A727802 /* Products */;
 			projectDirPath = "";
@@ -340,6 +466,7 @@
 				68F9E211D382654135417D13 /* ResoDeckMac */,
 				4AA35E5AE7601A901E1609C0 /* ResoDeckiOSWidget */,
 				0C5054501F2886CD426EDA6E /* ResoDeckMacWidget */,
+				9A3B3D0E16A13DE0707515BB /* ResoDeckTests */,
 			);
 		};
 /* End PBXProject section */
@@ -350,6 +477,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				376D54FE8AF471362C78C030 /* ChallengeSettingsSheet.swift in Sources */,
+				92C7DB19485D2F10D703EDA8 /* CommandPaletteView.swift in Sources */,
+				6B18D94C1F12373A608EB33C /* DataTransfer.swift in Sources */,
 				613EEC9908648E54FB0B3340 /* ExpenseEntity.swift in Sources */,
 				1D639E671BD9EF68E2C56DDE /* ExpenseParser.swift in Sources */,
 				453C2DEEF1EBF2BF328AFA17 /* ItemEditSheet.swift in Sources */,
@@ -358,13 +487,14 @@
 				8F0814AB32AAD5A01CAB642A /* QuickAddSheet.swift in Sources */,
 				1956EFC31C85C7CDA7BE6328 /* ReminderManager.swift in Sources */,
 				F859E2472CC2994C0D3BD020 /* ResoDeckHomeView.swift in Sources */,
+				EC2DCBE68B2B29CEA2672958 /* ResoDeckLocalChange.swift in Sources */,
 				8DC49D47A3A903F6E08779FE /* ResoDeckModels.swift in Sources */,
 				73A0062826FD6D3F2C0E076B /* ResoDeckPalette.swift in Sources */,
 				423D155DC9B13C3DB4E35F9F /* ResoDeckPersistence.swift in Sources */,
-				4C9BB2C6E7E203CD7567747B /* ResoDeckRootView.swift in Sources */,
 				E4D590DA8DB83C0C6BEEBCDE /* ResoDeckText.swift in Sources */,
 				002EC92D53F6A63E232BA573 /* ResoDeckTypes.swift in Sources */,
 				CDFC886842A385C79BE42308 /* ResoDeckWidget.swift in Sources */,
+				688616FD9760067A231391F7 /* SettingsView.swift in Sources */,
 				B43253409259928ED73CEF83 /* SpendingView.swift in Sources */,
 				A496D3D4F87A688CB1ACD0EC /* ToggleItemIntent.swift in Sources */,
 			);
@@ -375,6 +505,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				5445E1F82CD33A896634B544 /* ChallengeSettingsSheet.swift in Sources */,
+				FDA674FDCCFE132E20DB8216 /* CommandPaletteView.swift in Sources */,
+				3EF571D6A3ED3A01FAE98EAB /* DataTransfer.swift in Sources */,
 				44CC294983FD3A8B37879F84 /* ExpenseEntity.swift in Sources */,
 				BDF8B971C7361DEFC4D895D7 /* ExpenseParser.swift in Sources */,
 				26CE5E68F33BEDE01D1B274B /* ItemEditSheet.swift in Sources */,
@@ -384,6 +516,7 @@
 				92CBC69B4C49258F4236BBA6 /* QuickAddSheet.swift in Sources */,
 				CFA806EA11AED6E29F9542F4 /* ReminderManager.swift in Sources */,
 				FC1FA2670F34A0B0AEB81C64 /* ResoDeckHomeView.swift in Sources */,
+				72523B61A8051F2D71A5A8C4 /* ResoDeckLocalChange.swift in Sources */,
 				7B29F4791C2904B1F5C5553A /* ResoDeckModels.swift in Sources */,
 				2D152C9826120AA939B82B62 /* ResoDeckPalette.swift in Sources */,
 				ED009D2D1012311EC76B779E /* ResoDeckPersistence.swift in Sources */,
@@ -391,7 +524,11 @@
 				E938E91DE9DE588D51165C1B /* ResoDeckText.swift in Sources */,
 				90D432380424B5698497E508 /* ResoDeckTypes.swift in Sources */,
 				3C8071F23B95A325DBDF36E7 /* ResoDeckiOSApp.swift in Sources */,
+				429ADB5456DD9A134290844A /* SettingsView.swift in Sources */,
 				BE4C73FFF8E127349B1F7411 /* SpendingView.swift in Sources */,
+				DC163BC2269E1697C2D6EA6F /* SupabaseAccountView.swift in Sources */,
+				06272CA1D9C43224B591549D /* SupabaseAuthManager.swift in Sources */,
+				0976D9A1BEBB3F8AA82895A5 /* SupabaseSyncEngine.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -400,6 +537,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				372DA0CF1BC00A75A3E26D10 /* ChallengeSettingsSheet.swift in Sources */,
+				B1D0748592C6564F76AE977F /* CommandPaletteView.swift in Sources */,
+				DBF895E9B2898428ACE0CE48 /* DataTransfer.swift in Sources */,
 				318972420FD8657CB9889012 /* ExpenseEntity.swift in Sources */,
 				C947997770417AF6B2242D03 /* ExpenseParser.swift in Sources */,
 				FB9D38B63FD120B8F6107080 /* ItemEditSheet.swift in Sources */,
@@ -408,6 +547,7 @@
 				365D4B77E6A58C0D6676A63D /* QuickAddSheet.swift in Sources */,
 				1A4C773DB642600BFAF0B926 /* ReminderManager.swift in Sources */,
 				18121B1269CE70B197DD2FBF /* ResoDeckHomeView.swift in Sources */,
+				F520DB0F56C057D7721B5EF2 /* ResoDeckLocalChange.swift in Sources */,
 				EFA439B0EE83D2E25D8A8078 /* ResoDeckMacApp.swift in Sources */,
 				DA80706AED2C288CBB5CA090 /* ResoDeckModels.swift in Sources */,
 				415EB7230BFC663392DA5860 /* ResoDeckPalette.swift in Sources */,
@@ -415,7 +555,19 @@
 				C1C910E8E89F78FF96AF2993 /* ResoDeckRootView.swift in Sources */,
 				D7EF815FDDDA337CCCB6E4E4 /* ResoDeckText.swift in Sources */,
 				B8ECAF232239066AE8315EF1 /* ResoDeckTypes.swift in Sources */,
+				AEAE1C615CD44B2CE090F839 /* SettingsView.swift in Sources */,
 				063A1BB6B4914009EBD83EB5 /* SpendingView.swift in Sources */,
+				6EB5F1A6645123DAC4AA9FCE /* SupabaseAccountView.swift in Sources */,
+				A4E75E65A6669C7E5525C2FF /* SupabaseAuthManager.swift in Sources */,
+				D38FE97C1BAD3B1D16A79D4A /* SupabaseSyncEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B7A53F050E651ACCF79FECFB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A73A8C89C0A6686239A312B3 /* ResoDeckTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -424,6 +576,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				A2D5C822AAB6BB8B792BBA99 /* ChallengeSettingsSheet.swift in Sources */,
+				4F31D362DD9E694BA7819A3D /* CommandPaletteView.swift in Sources */,
+				A44BF6175112E4080D74C62C /* DataTransfer.swift in Sources */,
 				CDD0D9544B8A7D147E6210A2 /* ExpenseEntity.swift in Sources */,
 				13E2AAC0A580B05BF992E682 /* ExpenseParser.swift in Sources */,
 				B64F456225272467D7B68D31 /* ItemEditSheet.swift in Sources */,
@@ -432,13 +586,14 @@
 				3E453EBD5682658A72A188FA /* QuickAddSheet.swift in Sources */,
 				DE09CE7BB31EA80FC5A94469 /* ReminderManager.swift in Sources */,
 				025B5CE47B3FDE0D693CF8F4 /* ResoDeckHomeView.swift in Sources */,
+				B0DD38B5DF2B380DF7D6C019 /* ResoDeckLocalChange.swift in Sources */,
 				1FF0A1EF34FD42FC296B1C34 /* ResoDeckModels.swift in Sources */,
 				15E4423BB37ED788E56064D5 /* ResoDeckPalette.swift in Sources */,
 				7801D5E61E0BDDBAD6DC4025 /* ResoDeckPersistence.swift in Sources */,
-				73B6442CD3463FBDB376C6B8 /* ResoDeckRootView.swift in Sources */,
 				8986CDE186FC080AFCF75FF0 /* ResoDeckText.swift in Sources */,
 				E62400CABEEB8D93AFB7EB69 /* ResoDeckTypes.swift in Sources */,
 				CE2B5F375304A3096BD6A0E4 /* ResoDeckWidget.swift in Sources */,
+				CCDFFE70D9B0FC2670DB4A1C /* SettingsView.swift in Sources */,
 				37D30496AC224FDA67586223 /* SpendingView.swift in Sources */,
 				DCCB659329282407C6C93215 /* ToggleItemIntent.swift in Sources */,
 			);
@@ -451,6 +606,11 @@
 			isa = PBXTargetDependency;
 			target = 4AA35E5AE7601A901E1609C0 /* ResoDeckiOSWidget */;
 			targetProxy = 6C46E601A533EAF37A96D60B /* PBXContainerItemProxy */;
+		};
+		B171C3566AA7F2DE596218DA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 34AEBEDCBD659AC8783EFAC1 /* ResoDeckiOS */;
+			targetProxy = 270CBB185D2CDC0209BE7A32 /* PBXContainerItemProxy */;
 		};
 		E6FDFC20B50FC3AB2E817A6A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -495,7 +655,9 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 596CHM9HM7;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -515,6 +677,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -527,10 +690,12 @@
 		};
 		2B27AFEFABD0541859B57F23 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = FFA16B277F48C12442DC2DB9 /* Supabase.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = ResoDeckiOS/ResoDeckiOS.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "ResoDeckConfig/ResoDeckiOS-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = ResoDeck;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -547,8 +712,8 @@
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = ResoDeckiOS/ResoDeckiOSWidget.entitlements;
+				INFOPLIST_FILE = "ResoDeckConfig/ResoDeckiOSWidget-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "ResoDeck Widget";
-				INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -563,10 +728,12 @@
 		};
 		4127B89A56D2626EAFF388AB /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = FFA16B277F48C12442DC2DB9 /* Supabase.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = ResoDeckiOS/ResoDeckiOS.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "ResoDeckConfig/ResoDeckiOS-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = ResoDeck;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -613,7 +780,9 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 596CHM9HM7;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -627,6 +796,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -636,13 +806,29 @@
 			};
 			name = Release;
 		};
+		554A1E07F322AE9F10C99C07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.param.resodeck.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ResoDeckiOS.app/ResoDeckiOS";
+			};
+			name = Debug;
+		};
 		5D257DEA5CFDB932C4618989 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = ResoDeckiOS/ResoDeckiOSWidget.entitlements;
+				INFOPLIST_FILE = "ResoDeckConfig/ResoDeckiOSWidget-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "ResoDeck Widget";
-				INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -661,8 +847,9 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = ResoDeckMac/ResoDeckMacWidget.entitlements;
 				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = "ResoDeckConfig/ResoDeckMacWidget-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "ResoDeck Widget";
-				INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -676,11 +863,13 @@
 		};
 		619FD68278FD11618BA4DCAD /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = FFA16B277F48C12442DC2DB9 /* Supabase.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = ResoDeckMac/ResoDeckMac.entitlements;
 				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = "ResoDeckConfig/ResoDeckMac-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = ResoDeck;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -698,8 +887,9 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = ResoDeckMac/ResoDeckMacWidget.entitlements;
 				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = "ResoDeckConfig/ResoDeckMacWidget-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "ResoDeck Widget";
-				INFOPLIST_KEY_NSExtension_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -713,11 +903,13 @@
 		};
 		CA0D3D0B7E2D183957EF2156 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = FFA16B277F48C12442DC2DB9 /* Supabase.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = ResoDeckMac/ResoDeckMac.entitlements;
 				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = "ResoDeckConfig/ResoDeckMac-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = ResoDeck;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -726,6 +918,22 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.param.resodeck.mac;
 				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		F346074450B02ECD7A091767 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.param.resodeck.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ResoDeckiOS.app/ResoDeckiOS";
 			};
 			name = Release;
 		};
@@ -768,6 +976,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
+		A8A5010C285A01A65776956C /* Build configuration list for PBXNativeTarget "ResoDeckTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				554A1E07F322AE9F10C99C07 /* Debug */,
+				F346074450B02ECD7A091767 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		C641D24544362E1D1E8678D6 /* Build configuration list for PBXNativeTarget "ResoDeckiOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -778,6 +995,30 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D23B74A35201F26AF2F41F35 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.56.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		38950A2064C227F25D605F4B /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D23B74A35201F26AF2F41F35 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		BF26145249D2B3B8FE5C6934 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D23B74A35201F26AF2F41F35 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 00446ADDB5D1DCDAB6EA5DC6 /* Project object */;
 }

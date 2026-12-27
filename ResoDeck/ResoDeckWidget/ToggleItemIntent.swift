@@ -19,7 +19,7 @@ struct ToggleItemIntent: AppIntent {
         let container = try ResoDeckPersistence.makeContainer()
         let context = ModelContext(container)
         guard let item = try context.fetch(FetchDescriptor<TrackableItemEntity>())
-            .first(where: { $0.id.uuidString == itemID }) else {
+            .first(where: { $0.id.uuidString == itemID && $0.deletedAt == nil }) else {
             throw ToggleItemIntentError.itemNotFound
         }
         try await ItemOperations.toggleDone(item, in: context)

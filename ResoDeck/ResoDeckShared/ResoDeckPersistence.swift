@@ -1,9 +1,6 @@
 import SwiftData
 
 enum ResoDeckPersistence {
-    static let appGroupIdentifier = "group.com.param.resodeck"
-    static let cloudKitContainerIdentifier = "iCloud.com.param.resodeck"
-
     static func makeContainer() throws -> ModelContainer {
         let schema = Schema([
             TrackableItemEntity.self,
@@ -13,8 +10,8 @@ enum ResoDeckPersistence {
         let configuration = ModelConfiguration(
             "ResoDeck",
             schema: schema,
-            groupContainer: .identifier(appGroupIdentifier),
-            cloudKitDatabase: .automatic
+            groupContainer: .none,
+            cloudKitDatabase: .none
         )
         return try ModelContainer(for: schema, configurations: [configuration])
     }

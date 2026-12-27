@@ -9,6 +9,7 @@ struct ItemEditSheet: View {
     @State private var title: String
     @State private var category: ItemCategory
     @State private var targetNote: String
+    @State private var recurrenceRule: String
     @State private var hasReminder: Bool
     @State private var reminderAt: Date
     @State private var alertMessage: String?
@@ -18,6 +19,7 @@ struct ItemEditSheet: View {
         _title = State(initialValue: item.title)
         _category = State(initialValue: item.itemCategory)
         _targetNote = State(initialValue: item.targetNote)
+        _recurrenceRule = State(initialValue: item.recurrenceRule)
         let activeReminder = item.reminderAt.flatMap { $0 > .now ? $0 : nil }
         _hasReminder = State(initialValue: activeReminder != nil)
         _reminderAt = State(initialValue: activeReminder ?? .now.addingTimeInterval(60 * 60))
@@ -34,6 +36,9 @@ struct ItemEditSheet: View {
                         }
                     }
                     TextField("Target or note", text: $targetNote)
+                }
+                Section("Schedule") {
+                    RecurrencePicker(selection: $recurrenceRule)
                 }
                 reminderSection
             }
@@ -95,6 +100,7 @@ struct ItemEditSheet: View {
                     category: category,
                     targetNote: targetNote,
                     reminderAt: hasReminder ? reminderAt : nil,
+                    recurrenceRule: recurrenceRule,
                     in: modelContext
                 )
                 dismiss()

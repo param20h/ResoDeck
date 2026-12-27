@@ -47,12 +47,12 @@ struct ResoDeckWidgetProvider: TimelineProvider {
                 FetchDescriptor<TrackableItemEntity>(
                     sortBy: [SortDescriptor(\.updatedAt, order: .reverse)]
                 )
-            )
-            let done = items.filter(\.isDoneToday).count
+            ).filter { $0.deletedAt == nil }
+            let done = items.filter(\.didCompleteToday).count
             return ResoDeckWidgetEntry(
                 date: .now,
                 items: items.prefix(4).map {
-                    ResoDeckWidgetItem(id: $0.id.uuidString, title: $0.title, isDone: $0.isDoneToday)
+                    ResoDeckWidgetItem(id: $0.id.uuidString, title: $0.title, isDone: $0.didCompleteToday)
                 },
                 completed: done,
                 total: items.count,

@@ -9,6 +9,10 @@ final class ExpenseEntity {
     var category: String = ExpenseCategory.other.rawValue
     var source: String = ExpenseSource.manual.rawValue
     var createdAt: Date = Date.now
+    var updatedAt: Date = Date.now
+    var deletedAt: Date? = nil
+    var syncUserID: String? = nil
+    var needsSync: Bool = true
 
     init(
         id: UUID = UUID(),
@@ -16,7 +20,11 @@ final class ExpenseEntity {
         merchant: String,
         category: ExpenseCategory = .other,
         source: ExpenseSource = .manual,
-        createdAt: Date = .now
+        createdAt: Date = .now,
+        updatedAt: Date = .now,
+        deletedAt: Date? = nil,
+        syncUserID: String? = nil,
+        needsSync: Bool = true
     ) {
         self.id = id
         self.amount = amount
@@ -24,6 +32,10 @@ final class ExpenseEntity {
         self.category = category.rawValue
         self.source = source.rawValue
         self.createdAt = createdAt
+        self.updatedAt = updatedAt
+        self.deletedAt = deletedAt
+        self.syncUserID = syncUserID
+        self.needsSync = needsSync
     }
 }
 
@@ -35,12 +47,18 @@ enum ExpenseOperations {
         in context: ModelContext
     ) throws {
         expense.category = category.rawValue
+        expense.updatedAt = .now
+        expense.needsSync = true
         try context.save()
+        ResoDeckLocalChange.post()
     }
 
     @MainActor
     static func delete(_ expense: ExpenseEntity, in context: ModelContext) throws {
-        context.delete(expense)
+        expense.deletedAt = .now
+        expense.updatedAt = .now
+        expense.needsSync = true
         try context.save()
+        ResoDeckLocalChange.post()
     }
 }

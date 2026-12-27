@@ -23,9 +23,10 @@ enum ItemOperations {
             TrackableItemEntity.samples().forEach(context.insert)
         }
         if try context.fetch(FetchDescriptor<ChallengeBrief>()).isEmpty {
-            context.insert(ChallengeBrief())
+            context.insert(ChallengeBrief(isSampleData: true))
         }
         try context.save()
+        ResoDeckLocalChange.post()
         WidgetCenter.shared.reloadAllTimelines()
     }
 
@@ -36,6 +37,7 @@ enum ItemOperations {
         category: ItemCategory,
         targetNote: String,
         reminderAt: Date?,
+        recurrenceRule: String? = nil,
         in context: ModelContext
     ) async throws {
         let safeTitle = ResoDeckText.sanitize(title, maxLength: 120)
@@ -44,37 +46,78 @@ enum ItemOperations {
         item.category = category.rawValue
         item.targetNote = ResoDeckText.sanitize(targetNote, maxLength: 60)
         item.reminderAt = reminderAt
+        if let recurrenceRule {
+            item.recurrenceRule = recurrenceRule
+        }
         item.updatedAt = .now
+        item.deletedAt = nil
+        item.needsSync = true
+        item.isSampleData = false
         try context.save()
+        ResoDeckLocalChange.post()
         try await syncReminder(for: item)
         WidgetCenter.shared.reloadAllTimelines()
     }
 
     @MainActor
     static func toggleDone(_ item: TrackableItemEntity, in context: ModelContext) async throws {
-        item.isDoneToday.toggle()
-        if item.isDoneToday {
+        let wasDoneToday = item.didCompleteToday
+        let dayKey = RecurrenceSchedule.dayKey(for: .now)
+        item.isDoneToday = !wasDoneToday
+        if wasDoneToday {
+            item.completedDayKeys.removeAll { $0 == dayKey }
+            item.streak = max(0, item.streak - 1)
+        } else {
+            item.completedDayKeys.append(dayKey)
             item.streak += 1
             item.snoozedUntil = nil
-        } else {
-            item.streak = max(0, item.streak - 1)
         }
         item.updatedAt = .now
+        item.deletedAt = nil
+        item.needsSync = true
+        item.isSampleData = false
         try context.save()
+        ResoDeckLocalChange.post()
         try await syncReminder(for: item)
         WidgetCenter.shared.reloadAllTimelines()
     }
 
     @MainActor
     static func snooze(_ item: TrackableItemEntity, in context: ModelContext) async throws {
-        guard !item.isDoneToday else { return }
+        guard !item.didCompleteToday else { return }
         let snoozeEnd = Date.now.addingTimeInterval(4 * 60 * 60)
         item.snoozedUntil = snoozeEnd
         if let reminderAt = item.reminderAt, reminderAt < snoozeEnd {
             item.reminderAt = snoozeEnd
         }
         item.updatedAt = .now
+        item.needsSync = true
+        item.isSampleData = false
         try context.save()
+        ResoDeckLocalChange.post()
+        try await syncReminder(for: item)
+        WidgetCenter.shared.reloadAllTimelines()
+    }
+
+    @MainActor
+    static func completeFocus(
+        _ item: TrackableItemEntity,
+        minutes: Int,
+        in context: ModelContext
+    ) async throws {
+        guard minutes > 0 else { return }
+        item.focusMinutesTotal += minutes
+        if !item.didCompleteToday {
+            item.completedDayKeys.append(RecurrenceSchedule.dayKey(for: .now))
+            item.isDoneToday = true
+            item.streak += 1
+            item.snoozedUntil = nil
+        }
+        item.updatedAt = .now
+        item.needsSync = true
+        item.isSampleData = false
+        try context.save()
+        ResoDeckLocalChange.post()
         try await syncReminder(for: item)
         WidgetCenter.shared.reloadAllTimelines()
     }
@@ -82,8 +125,12 @@ enum ItemOperations {
     @MainActor
     static func delete(_ item: TrackableItemEntity, in context: ModelContext) async throws {
         ReminderManager.shared.cancel(itemID: item.id)
-        context.delete(item)
+        item.deletedAt = .now
+        item.updatedAt = .now
+        item.needsSync = true
+        item.isSampleData = false
         try context.save()
+        ResoDeckLocalChange.post()
         WidgetCenter.shared.reloadAllTimelines()
     }
 
@@ -92,13 +139,19 @@ enum ItemOperations {
         let items = try context.fetch(FetchDescriptor<TrackableItemEntity>())
         var changed = false
         for item in items {
-            if let snoozedUntil = item.snoozedUntil, snoozedUntil <= .now {
+            if item.deletedAt == nil,
+               let snoozedUntil = item.snoozedUntil,
+               snoozedUntil <= .now {
                 item.snoozedUntil = nil
                 item.updatedAt = .now
+                item.needsSync = true
                 changed = true
             }
         }
-        if changed { try context.save() }
+        if changed {
+            try context.save()
+            ResoDeckLocalChange.post()
+        }
     }
 
     @MainActor

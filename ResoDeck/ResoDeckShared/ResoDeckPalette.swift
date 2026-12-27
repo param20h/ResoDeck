@@ -1,12 +1,49 @@
 import SwiftUI
 
+#if os(iOS)
+import UIKit
+#elseif os(macOS)
+import AppKit
+#endif
+
 enum ResoDeckPalette {
-    static let cream = Color(red: 250 / 255, green: 247 / 255, blue: 242 / 255)
-    static let card = Color(red: 1, green: 254 / 255, blue: 251 / 255)
-    static let sage = Color(red: 129 / 255, green: 157 / 255, blue: 133 / 255)
-    static let sageWash = Color(red: 223 / 255, green: 234 / 255, blue: 221 / 255)
-    static let lavender = Color(red: 227 / 255, green: 220 / 255, blue: 241 / 255)
-    static let blush = Color(red: 245 / 255, green: 223 / 255, blue: 220 / 255)
-    static let charcoal = Color(red: 54 / 255, green: 52 / 255, blue: 49 / 255)
-    static let secondaryInk = Color(red: 126 / 255, green: 119 / 255, blue: 111 / 255)
+    static let cream = adaptive(light: 0xFAF7F2, dark: 0x141513)
+    static let card = adaptive(light: 0xFFFFFF, dark: 0x1F211E)
+    static let cardBorder = adaptive(light: 0xE5E0D8, dark: 0x2F322E)
+    static let charcoal = adaptive(light: 0x1E1F1C, dark: 0xF3F1EC)
+    static let secondaryInk = adaptive(light: 0x5C5F58, dark: 0xA6A9A2)
+    static let sage = adaptive(light: 0x3F6B52, dark: 0x8EC4A3)
+    static let sageWash = adaptive(light: 0xE6F0EA, dark: 0x233329)
+    static let lavender = adaptive(light: 0xE3DCF1, dark: 0x342D40)
+    static let blush = adaptive(light: 0xF5DFDC, dark: 0x3D2B2A)
+    static let onAccent = adaptive(light: 0xFFFFFF, dark: 0x141513)
+
+    private static func adaptive(light: UInt32, dark: UInt32) -> Color {
+        #if os(iOS)
+        Color(uiColor: UIColor { traits in
+            let hex = traits.userInterfaceStyle == .dark ? dark : light
+            return UIColor(
+                red: component(hex, shift: 16),
+                green: component(hex, shift: 8),
+                blue: component(hex, shift: 0),
+                alpha: 1
+            )
+        })
+        #elseif os(macOS)
+        Color(nsColor: NSColor(name: nil) { appearance in
+            let isDark = appearance.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua
+            let hex = isDark ? dark : light
+            return NSColor(
+                calibratedRed: component(hex, shift: 16),
+                green: component(hex, shift: 8),
+                blue: component(hex, shift: 0),
+                alpha: 1
+            )
+        })
+        #endif
+    }
+
+    private static func component(_ hex: UInt32, shift: UInt32) -> CGFloat {
+        CGFloat((hex >> shift) & 0xFF) / 255
+    }
 }

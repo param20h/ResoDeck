@@ -24,7 +24,10 @@ final class ReminderManager {
         let identifier = notificationIdentifier(for: item.id)
         center.removePendingNotificationRequests(withIdentifiers: [identifier])
 
-        guard !item.isDoneToday, let reminderAt = item.reminderAt, reminderAt > .now else { return }
+        guard item.deletedAt == nil,
+              !item.didCompleteToday,
+              let reminderAt = item.reminderAt,
+              reminderAt > .now else { return }
         try await requestAuthorizationIfNeeded()
 
         let content = UNMutableNotificationContent()
@@ -51,7 +54,10 @@ final class ReminderManager {
     func reconcile(items: [TrackableItemEntity]) async throws {
         let validIdentifiers = Set(
             items.compactMap { item -> String? in
-                guard !item.isDoneToday, let reminderAt = item.reminderAt, reminderAt > .now else {
+                guard item.deletedAt == nil,
+                      !item.didCompleteToday,
+                      let reminderAt = item.reminderAt,
+                      reminderAt > .now else {
                     return nil
                 }
                 return notificationIdentifier(for: item.id)

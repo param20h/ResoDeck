@@ -67,6 +67,9 @@ struct ChallengeSettingsSheet: View {
             challenge.title = cleanTitle
             challenge.constraintNote = ResoDeckText.sanitize(constraintNote, maxLength: 100)
             challenge.updatedAt = .now
+            challenge.deletedAt = nil
+            challenge.needsSync = true
+            challenge.isSampleData = false
         } else {
             modelContext.insert(
                 ChallengeBrief(
@@ -77,6 +80,7 @@ struct ChallengeSettingsSheet: View {
         }
         do {
             try modelContext.save()
+            ResoDeckLocalChange.post()
             dismiss()
         } catch {
             alertMessage = error.localizedDescription

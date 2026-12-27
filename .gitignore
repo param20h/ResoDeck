@@ -1,0 +1,7 @@
+/ResoDeck/ResoDeckConfig/Supabase.local.xcconfig
+.env
+.env.local
+web/.next/
+web/node_modules/
+DerivedData/
+.DS_Store
